@@ -1,11 +1,9 @@
 package software.ulpgc.kata2.io;
 
 import software.ulpgc.kata2.model.Movie;
+import software.ulpgc.kata2.serializer.TsvMovieParser;
 
-import java.io.BufferedInputStream;
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.InputStream;
+import java.io.*;
 import java.net.HttpURLConnection;
 import java.net.MalformedURLException;
 import java.net.URL;
@@ -38,7 +36,7 @@ public class RemoteMovieLoader {
    }
 
    private List<Movie> loadAllFrom(InputStream inputStream) throws IOException {
-        return loadFrom(new BufferedInputStream(new inputStreamReader(inputStream)));
+        return loadFrom(new BufferedInputStream(new InputStreamReader(inputStream)));
    }
 
     private List<Movie> loadFrom(BufferedReader reader) throws IOException {

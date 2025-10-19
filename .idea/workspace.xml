@@ -4,14 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a375dac5-ec43-4007-9f8d-4c3b782bdc45" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/Main.java" afterDir="false" />
+    <list default="true" id="a375dac5-ec43-4007-9f8d-4c3b782bdc45" name="Changes" comment="Movieloader Ineterface and RemoteMovieLoader class implemented">
+      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/serializer/MovieParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/serializer/TsvMovieParser.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/io/RemoteMovieLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/io/RemoteMovieLoader.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -71,11 +68,42 @@
       <updated>1760299386168</updated>
       <workItem from="1760299387149" duration="4546000" />
       <workItem from="1760800917134" duration="1254000" />
-      <workItem from="1760890706498" duration="2967000" />
+      <workItem from="1760890706498" duration="4394000" />
     </task>
+    <task id="LOCAL-00001" summary="Init project and Git remote">
+      <option name="closed" value="true" />
+      <created>1760895316780</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1760895316780</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Movie record done">
+      <option name="closed" value="true" />
+      <created>1760895377646</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1760895377646</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Movieloader Ineterface and RemoteMovieLoader class implemented">
+      <option name="closed" value="true" />
+      <created>1760896181548</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1760896181548</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Init project and Git remote" />
+    <MESSAGE value="Movie record done" />
+    <MESSAGE value="Movieloader Ineterface and RemoteMovieLoader class implemented" />
+    <option name="LAST_COMMIT_MESSAGE" value="Movieloader Ineterface and RemoteMovieLoader class implemented" />
   </component>
 </project>
