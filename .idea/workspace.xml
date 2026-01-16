@@ -4,20 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a375dac5-ec43-4007-9f8d-4c3b782bdc45" name="Changes" comment="Main implemented">
-      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/io/MovieDeserializer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/model/Histogram.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/serializer/HistogramBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="a375dac5-ec43-4007-9f8d-4c3b782bdc45" name="Changes" comment="Kata 2 finished">
+      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/serializer/MovieParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/serializer/TsvMovieParser.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/io/MovieDeserializer.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/io/RemoteMovieLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/io/RemoteMovieLoader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/model/Histogram.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/model/Movie.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/model/Movie.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/serializer/MovieParser.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/serializer/TsvMovieParser.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata2/serializer/HistogramBuilder.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,14 +24,26 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Record" />
-        <option value="Interface" />
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;heleengb&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/heleengb/kata2.git&quot;,
+    &quot;accountId&quot;: &quot;0cca5796-ec63-4f7d-8133-2dfa12fad4e5&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
@@ -56,7 +64,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/Usuario/Desktop/puta_uni/IS2/kata3_ubay",
+    "last_opened_file_path": "C:/Users/Usuario/Desktop/puta_uni/IS2/katas/codigo katas/kata2 - copia",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -88,6 +96,8 @@
       <workItem from="1760800917134" duration="1254000" />
       <workItem from="1760890706498" duration="10452000" />
       <workItem from="1765814289625" duration="3241000" />
+      <workItem from="1767816104849" duration="1160000" />
+      <workItem from="1768581080195" duration="1668000" />
     </task>
     <task id="LOCAL-00001" summary="Init project and Git remote">
       <option name="closed" value="true" />
@@ -129,7 +139,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760896884025</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Kata 2 finished">
+      <option name="closed" value="true" />
+      <created>1767816142019</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1767816142019</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -141,6 +159,7 @@
     <MESSAGE value="Movieloader Ineterface and RemoteMovieLoader class implemented" />
     <MESSAGE value="MovieParser Interface and TsvMovieParser class implemented" />
     <MESSAGE value="Main implemented" />
-    <option name="LAST_COMMIT_MESSAGE" value="Main implemented" />
+    <MESSAGE value="Kata 2 finished" />
+    <option name="LAST_COMMIT_MESSAGE" value="Kata 2 finished" />
   </component>
 </project>
